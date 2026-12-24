@@ -1,0 +1,4502 @@
+[
+{
+"id": "CVE-2026-86218",
+"gold": [
+"N-able",
+"N-central"
+],
+"raw": "```json\n{\n  \"vendor\": \"N-central\",\n  \"product\": \"N-central: before 2026.3.1.14\"\n}\n```",
+"tokens": 36,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2019-7609",
+"gold": [
+"Elastic",
+"Kibana"
+],
+"raw": "{\n  \"vendor\": \"Elastic\",\n  \"product\": \"Kibana\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-25608",
+"gold": [
+"Liferay",
+"Portal and DXP"
+],
+"raw": "```json\n{\n  \"vendor\": \"Liferay\",\n  \"product\": \"Liferay Portal\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-8816",
+"gold": [
+"Pi-hole",
+"AdminLTE"
+],
+"raw": "```json\n{\n  \"vendor\": \"Pi-hole\",\n  \"product\": \"Pi-hole Web v4.3.2 (aka AdminLTE)\"\n}\n```",
+"tokens": 33,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-40602",
+"gold": [
+"SonicWall",
+"SMA1000 appliance"
+],
+"raw": "{\n  \"vendor\": \"SonicWall\",\n  \"product\": \"SMA1000\"\n}",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-26501",
+"gold": [
+"Veeam",
+"Backup & Replication"
+],
+"raw": "```json\n{\n  \"vendor\": \"Veeam\",\n  \"product\": \"Backup & Replication\"\n}\n```",
+"tokens": 25,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-23760",
+"gold": [
+"SmarterTools",
+"SmarterMail"
+],
+"raw": "{\n  \"vendor\": \"SmarterTools\",\n  \"product\": \"SmarterMail\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-28432",
+"gold": [
+"MinIO",
+"MinIO"
+],
+"raw": "{\n  \"vendor\": \"MinIO\",\n  \"product\": \"MinIO\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-25280",
+"gold": [
+"D-Link",
+"DIR-820 Router"
+],
+"raw": "```json\n{\n  \"vendor\": \"D-Link\",\n  \"product\": \"DIR820LA1_FW105B03\"\n}\n```",
+"tokens": 34,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-20867",
+"gold": [
+"VMware",
+"Tools"
+],
+"raw": "{\n  \"vendor\": \"VMware\",\n  \"product\": \"ESXi\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-7101",
+"gold": [
+"Spreadsheet::ParseExcel",
+"Spreadsheet::ParseExcel"
+],
+"raw": "{\n  \"vendor\": \"Open Source\",\n  \"product\": \"Spreadsheet::ParseExcel\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2019-0193",
+"gold": [
+"Apache",
+"Solr"
+],
+"raw": "{\n  \"vendor\": \"Apache\",\n  \"product\": \"Solr\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-3560",
+"gold": [
+"Red Hat",
+"Polkit"
+],
+"raw": "{\n  \"vendor\": \"polkit\",\n  \"product\": \"polkit\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2019-17026",
+"gold": [
+"Mozilla",
+"Firefox and Thunderbird"
+],
+"raw": "{\n  \"vendor\": \"Mozilla\",\n  \"product\": \"Firefox\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-26085",
+"gold": [
+"Atlassian",
+"Confluence Server"
+],
+"raw": "{\n  \"vendor\": \"Atlassian\",\n  \"product\": \"Confluence\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2014-6271",
+"gold": [
+"GNU",
+"Bourne-Again Shell (Bash)"
+],
+"raw": "{\n  \"vendor\": \"GNU\",\n  \"product\": \"Bash\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-66384",
+"gold": [
+"JFrog",
+"Artifactory"
+],
+"raw": "```json\n{\n  \"vendor\": \"Docker\",\n  \"product\": \"Docker Cache\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-7273",
+"gold": [
+"Zyxel",
+"GS1900 Series Switches"
+],
+"raw": "{\n  \"vendor\": \"Zyxel\",\n  \"product\": \"GS1900-48HPv2\"\n}",
+"tokens": 28,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-47966",
+"gold": [
+"Zoho",
+"ManageEngine"
+],
+"raw": "{\n  \"vendor\": \"Zoho\",\n  \"product\": \"ManageEngine\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-21237",
+"gold": [
+"Android",
+"Pixel"
+],
+"raw": "```json\n{\n  \"vendor\": \"Android\",\n  \"product\": \"Android-13\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-26871",
+"gold": [
+"Trend Micro",
+"Apex Central"
+],
+"raw": "```json\n{\n  \"vendor\": \"Trend Micro\",\n  \"product\": \"Apex Central\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-46337",
+"gold": [
+"ADOdb",
+"ADOdb"
+],
+"raw": "```json\n{\n  \"vendor\": \"Adodb\",\n  \"product\": \"Adodb\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-4063",
+"gold": [
+"Sierra Wireless",
+"AirLink ALEOS"
+],
+"raw": "{\n  \"vendor\": \"Sierra Wireless\",\n  \"product\": \"AirLink ES450 FW 4.9.3\"\n}",
+"tokens": 30,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-22225",
+"gold": [
+"VMware",
+"ESXi"
+],
+"raw": "```json\n{\n  \"vendor\": \"VMware\",\n  \"product\": \"ESXi\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-35247",
+"gold": [
+"SolarWinds",
+"Serv-U"
+],
+"raw": "{\n  \"vendor\": \"SolarWinds\",\n  \"product\": \"Serv-U\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-34910",
+"gold": [
+"Ubiquiti",
+"UniFi OS"
+],
+"raw": "{\n  \"vendor\": \"D-Link\",\n  \"product\": \"UniFi OS\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2021-30761",
+"gold": [
+"Apple",
+"iOS"
+],
+"raw": "```json\n{\n  \"vendor\": \"Apple\",\n  \"product\": \"iOS\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-110447",
+"gold": [
+"Collabora",
+"Collabora Online – Built-in CODE Server"
+],
+"raw": "{\n  \"vendor\": \"Collabora\",\n  \"product\": \"Collabora Online\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-144435",
+"gold": [
+"F5",
+"AI Guardrails and Red Team"
+],
+"raw": "{\n  \"vendor\": \"AI Guardrails\",\n  \"product\": \"Red Team\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-132224",
+"gold": [
+"Optimizely",
+"Web Experimentation"
+],
+"raw": "{\n  \"vendor\": \"Optimizely\",\n  \"product\": \"Web Experimentation\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-22893",
+"gold": [
+"Ivanti",
+"Pulse Connect Secure"
+],
+"raw": "{\n  \"vendor\": \"Pulse Secure\",\n  \"product\": \"Pulse Connect Secure\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2015-1427",
+"gold": [
+"Elastic",
+"Elasticsearch"
+],
+"raw": "```json\n{\n  \"vendor\": \"Elasticsearch\",\n  \"product\": \"Elasticsearch\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2021-22991",
+"gold": [
+"F5",
+"BIG-IP Traffic Management Microkernel"
+],
+"raw": "```json\n{\n  \"vendor\": \"F5 Networks\",\n  \"product\": \"BIG-IP\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2022-41223",
+"gold": [
+"Mitel",
+"MiVoice Connect"
+],
+"raw": "{\n  \"vendor\": \"MiVoice\",\n  \"product\": \"MiVoice Connect\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-34362",
+"gold": [
+"Progress",
+"MOVEit Transfer"
+],
+"raw": "{\n  \"vendor\": \"MOVEit\",\n  \"product\": \"Transfer\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2016-10033",
+"gold": [
+"PHP",
+"PHPMailer"
+],
+"raw": "```json\n{\n  \"vendor\": \"PHPMailer\",\n  \"product\": \"isMail\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-14733",
+"gold": [
+"WatchGuard",
+"Firebox"
+],
+"raw": "{\n  \"vendor\": \"WatchGuard\",\n  \"product\": \"Fireware OS\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-46604",
+"gold": [
+"Apache",
+"ActiveMQ"
+],
+"raw": "{\n  \"vendor\": \"Apache\",\n  \"product\": \"Java\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-4034",
+"gold": [
+"Red Hat",
+"Polkit"
+],
+"raw": "{\n  \"vendor\": \"Kitware\",\n  \"product\": \"pkexec\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2019-12989",
+"gold": [
+"Citrix",
+"SD-WAN and NetScaler"
+],
+"raw": "```json\n{\n  \"vendor\": \"Citrix\",\n  \"product\": \"SD-WAN\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-41277",
+"gold": [
+"Metabase",
+"Metabase"
+],
+"raw": "{\n  \"vendor\": \"Metabase\",\n  \"product\": \"Metabase\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-48710",
+"gold": [
+"Kludex",
+"Starlette"
+],
+"raw": "```json\n{\n  \"vendor\": \"Starlette\",\n  \"product\": \"Starlette\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2019-9874",
+"gold": [
+"Sitecore",
+"CMS and Experience Platform (XP)"
+],
+"raw": "{\n  \"vendor\": \"Sitecore\",\n  \"product\": \"Sitecore.Security.AntiCSRF\"\n}",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-46748",
+"gold": [
+"F5",
+"BIG-IP Configuration Utility"
+],
+"raw": "{\n  \"vendor\": \"F5\",\n  \"product\": \"BIG-IP\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2016-0752",
+"gold": [
+"Rails",
+"Ruby on Rails"
+],
+"raw": "{\n  \"vendor\": \"Ruby on Rails\",\n  \"product\": \"Action View\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-40536",
+"gold": [
+"SolarWinds",
+"Web Help Desk"
+],
+"raw": "```json\n{\n  \"vendor\": \"SolarWinds\",\n  \"product\": \"Web Help Desk\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-40438",
+"gold": [
+"Apache",
+"Apache"
+],
+"raw": "```json\n{\n  \"vendor\": \"Apache\",\n  \"product\": \"Http Server\"\n}\n```",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-25297",
+"gold": [
+"Nagios",
+"Nagios XI"
+],
+"raw": "```json\n{\n  \"vendor\": \"Nagios\",\n  \"product\": \"Nagios XI\"\n}\n```",
+"tokens": 25,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-40655",
+"gold": [
+"D-Link",
+"DIR-605 Router"
+],
+"raw": "```json\n{\n  \"vendor\": \"D-LINK\",\n  \"product\": \"D-LINK-DIR-605 B2\"\n}\n```",
+"tokens": 32,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-61884",
+"gold": [
+"Oracle",
+"E-Business Suite"
+],
+"raw": "{\n  \"vendor\": \"Oracle\",\n  \"product\": \"Oracle Configurator\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2014-7169",
+"gold": [
+"GNU",
+"Bourne-Again Shell (Bash)"
+],
+"raw": "{\n  \"vendor\": \"GNU\",\n  \"product\": \"Bash\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-64328",
+"gold": [
+"Sangoma",
+"FreePBX"
+],
+"raw": "{\n  \"vendor\": \"FreePBX\",\n  \"product\": \"FreePBX Endpoint Manager\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-24423",
+"gold": [
+"SmarterTools",
+"SmarterMail"
+],
+"raw": "```json\n{\n  \"vendor\": \"SmarterTools\",\n  \"product\": \"SmarterMail\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-43770",
+"gold": [
+"Roundcube",
+"Webmail"
+],
+"raw": "```json\n{\n  \"vendor\": \"Roundcube\",\n  \"product\": \"Roundcube\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-48939",
+"gold": [
+"iCagenda",
+"iCagenda"
+],
+"raw": "{\n  \"vendor\": \"Joomla\",\n  \"product\": \"iCagenda\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2020-12641",
+"gold": [
+"Roundcube",
+"Roundcube Webmail"
+],
+"raw": "```json\n{\n  \"vendor\": \"Roundcube Webmail\",\n  \"product\": \"rcube_image.php\"\n}\n```",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2018-19953",
+"gold": [
+"QNAP",
+"Network Attached Storage (NAS)"
+],
+"raw": "{\n  \"vendor\": \"QNAP\",\n  \"product\": \"QTS\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-16278",
+"gold": [
+"Nostromo",
+"nhttpd"
+],
+"raw": "```json\n{\n  \"vendor\": \"nopcode\",\n  \"product\": \"nhttpd\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2013-0431",
+"gold": [
+"Oracle",
+"Java Runtime Environment (JRE)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Oracle\",\n  \"product\": \"Java Runtime Environment\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-133146",
+"gold": [
+"Ping Identity",
+"PingAM"
+],
+"raw": "{\n  \"vendor\": \"Ping\",\n  \"product\": \"PingAM\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2022-42475",
+"gold": [
+"Fortinet",
+"FortiOS"
+],
+"raw": "{\n  \"vendor\": \"Fortinet\",\n  \"product\": \"FortiOS\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-11708",
+"gold": [
+"Mozilla",
+"Firefox and Thunderbird"
+],
+"raw": "{\n  \"vendor\": \"Mozilla\",\n  \"product\": \"Firefox\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-2533",
+"gold": [
+"PaperCut",
+"NG/MF"
+],
+"raw": "{\n  \"vendor\": \"PaperCut\",\n  \"product\": \"NG/MF\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-0257",
+"gold": [
+"Palo Alto Networks",
+"PAN-OS"
+],
+"raw": "```json\n{\n  \"vendor\": \"Palo Alto Networks\",\n  \"product\": \"PAN-OS® software\"\n}\n```",
+"tokens": 28,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-13379",
+"gold": [
+"Fortinet",
+"FortiOS"
+],
+"raw": "{\n  \"vendor\": \"Fortinet\",\n  \"product\": \"FortiOS\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-25915",
+"gold": [
+"Danfoss",
+"AK-SM 800A Series"
+],
+"raw": "```json\n{\n  \"vendor\": \"Unknown\",\n  \"product\": \"Unknown\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": true
+},
+{
+"id": "CVE-2022-31199",
+"gold": [
+"Netwrix",
+"Auditor"
+],
+"raw": "{\n  \"vendor\": \"Netwrix\",\n  \"product\": \"Auditor User Activity Video Recording\"\n}",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-24200",
+"gold": [
+"Apple",
+"iOS and iPadOS"
+],
+"raw": "{\n  \"vendor\": \"Apple\",\n  \"product\": \"iOS\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2015-5317",
+"gold": [
+"Jenkins",
+"Jenkins User Interface (UI)"
+],
+"raw": "{\n  \"vendor\": \"Jenkins\",\n  \"product\": \"Jenkins\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-109618",
+"gold": [
+"PHP Group",
+"PHP"
+],
+"raw": "```json\n{\n  \"vendor\": \"PHP\",\n  \"product\": \"PHP\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2021-33044",
+"gold": [
+"Dahua",
+"IP Camera Firmware"
+],
+"raw": "```json\n{\n  \"vendor\": \"Dahua\",\n  \"product\": \"Unknown\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-1879",
+"gold": [
+"Apple",
+"iOS, iPadOS, and watchOS"
+],
+"raw": "```json\n{\n  \"vendor\": \"Apple\",\n  \"product\": \"iOS\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-21893",
+"gold": [
+"Ivanti",
+"Connect Secure, Policy Secure, and Neurons"
+],
+"raw": "{\n  \"vendor\": \"Ivanti\",\n  \"product\": \"Connect Secure, Policy Secure, Neurons for ZTA\"\n}",
+"tokens": 28,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-10441",
+"gold": [
+"Synology",
+"DiskStation Manager (DSM)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Synology\",\n  \"product\": \"BeeStation OS\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-102895",
+"gold": [
+"GPUStack",
+"GPUStack"
+],
+"raw": "```json\n{\n  \"vendor\": \"GPUStack\",\n  \"product\": \"GPUStack\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2010-5326",
+"gold": [
+"SAP",
+"NetWeaver"
+],
+"raw": "```json\n{\n  \"vendor\": \"SAP\",\n  \"product\": \"Invoker Servlet\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-8468",
+"gold": [
+"Trend Micro",
+"Apex One, OfficeScan and Worry-Free Business Security Agents"
+],
+"raw": "{\n  \"vendor\": \"Trend Micro\",\n  \"product\": \"Apex One (2019), OfficeScan XG, Worry-Free Business Security (9.0, 9.5, 10.0)\"\n}",
+"tokens": 51,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-7600",
+"gold": [
+"Drupal",
+"Drupal core"
+],
+"raw": "```json\n{\n  \"vendor\": \"Drupal\",\n  \"product\": \"Drupal\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-27926",
+"gold": [
+"Synacor",
+"Zimbra Collaboration Suite (ZCS)"
+],
+"raw": "{\n  \"vendor\": \"Zimbra\",\n  \"product\": \"Zimbra Collaboration (ZCS) 9.0\"\n}",
+"tokens": 29,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2015-2051",
+"gold": [
+"D-Link",
+"DIR-645 Router"
+],
+"raw": "```json\n{\n  \"vendor\": \"D-Link\",\n  \"product\": \"DIR-645\"\n}\n```",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-9841",
+"gold": [
+"PHPUnit",
+"PHPUnit"
+],
+"raw": "```json\n{\n  \"vendor\": \"PHPUnit\",\n  \"product\": \"PHP Unit\"\n}\n```",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-17621",
+"gold": [
+"D-Link",
+"DIR-859 Router"
+],
+"raw": "{\n  \"vendor\": \"D-Link\",\n  \"product\": \"DIR-859\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-47986",
+"gold": [
+"IBM",
+"Aspera Faspex"
+],
+"raw": "```json\n{\n  \"vendor\": \"IBM\",\n  \"product\": \"Aspera Faspex 4.4.2\"\n}\n```",
+"tokens": 31,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2016-2388",
+"gold": [
+"SAP",
+"NetWeaver"
+],
+"raw": "```json\n{\n  \"vendor\": \"SAP\",\n  \"product\": \"SAP NetWeaver AS JAVA 7.4\"\n}\n```",
+"tokens": 31,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-20016",
+"gold": [
+"SonicWall",
+"SSLVPN SMA100"
+],
+"raw": "{\n  \"vendor\": \"SonicWall\",\n  \"product\": \"SMA100\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-0994",
+"gold": [
+"Trimble",
+"Cityworks"
+],
+"raw": "{\n  \"vendor\": \"Trimble\",\n  \"product\": \"Cityworks\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-22515",
+"gold": [
+"Atlassian",
+"Confluence Data Center and Server"
+],
+"raw": "```json\n{\n  \"vendor\": \"Atlassian\",\n  \"product\": \"Confluence\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-8068",
+"gold": [
+"Citrix",
+"Session Recording"
+],
+"raw": "```json\n{\n  \"vendor\": \"Citrix\",\n  \"product\": \"Session Recording\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-104286",
+"gold": [
+"Fortinet",
+"FortiMail"
+],
+"raw": "{\n  \"vendor\": \"Fortinet\",\n  \"product\": \"FortiMail\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2013-6282",
+"gold": [
+"Linux",
+"Kernel"
+],
+"raw": "{\n  \"vendor\": \"Linux\",\n  \"product\": \"kernel\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-55550",
+"gold": [
+"Mitel",
+"MiCollab"
+],
+"raw": "{\n  \"vendor\": \"Mitel\",\n  \"product\": \"MiCollab\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-22175",
+"gold": [
+"GitLab",
+"GitLab"
+],
+"raw": "{\n  \"vendor\": \"GitLab\",\n  \"product\": \"GitLab\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-11371",
+"gold": [
+"Gladinet",
+"CentreStack and Triofox"
+],
+"raw": "{\n  \"vendor\": \"Gladinet\",\n  \"product\": \"CentreStack and TrioFox\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-22527",
+"gold": [
+"Atlassian",
+"Confluence Data Center and Server"
+],
+"raw": "{\n  \"vendor\": \"Atlassian\",\n  \"product\": \"Confluence\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-35616",
+"gold": [
+"Fortinet",
+"FortiClient EMS"
+],
+"raw": "{\n  \"vendor\": \"Fortinet\",\n  \"product\": \"FortiClientEMS\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-3400",
+"gold": [
+"Palo Alto Networks",
+"PAN-OS"
+],
+"raw": "{\n  \"vendor\": \"Palo Alto Networks\",\n  \"product\": \"PAN-OS\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-7247",
+"gold": [
+"OpenBSD",
+"OpenSMTPD"
+],
+"raw": "```json\n{\n  \"vendor\": \"OpenBSD\",\n  \"product\": \"OpenSMTPD\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-35730",
+"gold": [
+"Roundcube",
+"Roundcube Webmail"
+],
+"raw": "{\n  \"vendor\": \"Roundcube\",\n  \"product\": \"Webmail\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-34028",
+"gold": [
+"Commvault",
+"Command Center"
+],
+"raw": "{\n  \"vendor\": \"Commvault\",\n  \"product\": \"Command Center\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-119977",
+"gold": [
+"WordPress",
+"WordPress Core"
+],
+"raw": "```json\n{\n  \"vendor\": \"WordPress\",\n  \"product\": \"Core\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-42009",
+"gold": [
+"Roundcube",
+"Webmail"
+],
+"raw": "{\n  \"vendor\": \"Roundcube\",\n  \"product\": \"Roundcube\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-27102",
+"gold": [
+"Accellion",
+"FTA"
+],
+"raw": "```json\n{\n  \"vendor\": \"Accellion\",\n  \"product\": \"FTA 9_12_411 and earlier\"\n}\n```",
+"tokens": 33,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-68645",
+"gold": [
+"Synacor",
+"Zimbra Collaboration Suite (ZCS)"
+],
+"raw": "{\n  \"vendor\": \"Zimbra\",\n  \"product\": \"Zimbra Collaboration (ZCS)\"\n}",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-46817",
+"gold": [
+"Oracle",
+"E-Business Suite"
+],
+"raw": "{\n  \"vendor\": \"Oracle\",\n  \"product\": \"Oracle Payments\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2015-2291",
+"gold": [
+"Intel",
+"Ethernet Diagnostics Driver for Windows"
+],
+"raw": "{\n  \"vendor\": \"Intel\",\n  \"product\": \"Intel Ethernet diagnostics driver\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-11680",
+"gold": [
+"ProjectSend",
+"ProjectSend"
+],
+"raw": "```json\n{\n  \"vendor\": \"ProjectSend\",\n  \"product\": \"ProjectSend\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-10189",
+"gold": [
+"Zoho",
+"ManageEngine"
+],
+"raw": "```json\n{\n  \"vendor\": \"Zoho\",\n  \"product\": \"ManageEngine Desktop Central\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-38950",
+"gold": [
+"ZKTeco",
+"BioTime"
+],
+"raw": "{\n  \"vendor\": \"ZKTeco\",\n  \"product\": \"ZKBioTime\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-1003030",
+"gold": [
+"Jenkins",
+"Matrix Project Plugin"
+],
+"raw": "```json\n{\n  \"vendor\": \"Atlassian\",\n  \"product\": \"Jenkins\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-43208",
+"gold": [
+"NextGen Healthcare",
+"Mirth Connect"
+],
+"raw": "```json\n{\n  \"vendor\": \"NextGen Healthcare\",\n  \"product\": \"Mirth Connect\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-2628",
+"gold": [
+"Oracle",
+"WebLogic Server"
+],
+"raw": "{\n  \"vendor\": \"Oracle\",\n  \"product\": \"Oracle WebLogic Server\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-15409",
+"gold": [
+"SonicWall",
+"SMA1000 Appliances"
+],
+"raw": "{\n  \"vendor\": \"SMA\",\n  \"product\": \"SMA1000\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2022-0995",
+"gold": [
+"Linux",
+"Kernel"
+],
+"raw": "{\n  \"vendor\": \"Linux\",\n  \"product\": \"kernel\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-50603",
+"gold": [
+"Aviatrix",
+"Controllers"
+],
+"raw": "{\n  \"vendor\": \"Aviatrix\",\n  \"product\": \"Aviatrix Controller\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-18988",
+"gold": [
+"TeamViewer",
+"Desktop"
+],
+"raw": "{\n  \"vendor\": \"TeamViewer\",\n  \"product\": \"TeamViewer Desktop\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-58136",
+"gold": [
+"Yiiframework",
+"Yii"
+],
+"raw": "{\n  \"vendor\": \"Yii\",\n  \"product\": \"Yii 2\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2021-25489",
+"gold": [
+"Samsung",
+"Mobile Devices"
+],
+"raw": "```json\n{\n  \"vendor\": \"Qualcomm\",\n  \"product\": \"Modem Interface Driver\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-6218",
+"gold": [
+"RARLAB",
+"WinRAR"
+],
+"raw": "{\n  \"vendor\": \"RARLAB\",\n  \"product\": \"WinRAR\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-120017",
+"gold": [
+"SAP",
+"NetWeaver AS ABAP and ABAP Platform"
+],
+"raw": "{\n  \"vendor\": \"SAP\",\n  \"product\": \"SAP NetWeaver AS ABAP and ABAP Platform\"\n}",
+"tokens": 28,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-8467",
+"gold": [
+"Trend Micro",
+"Apex One and OfficeScan"
+],
+"raw": "```json\n{\n  \"vendor\": \"Trend Micro\",\n  \"product\": \"Apex One\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2016-3715",
+"gold": [
+"ImageMagick",
+"ImageMagick"
+],
+"raw": "```json\n{\n  \"vendor\": \"ImageMagick\",\n  \"product\": \"ImageMagick\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-109619",
+"gold": [
+"PHP Group",
+"PHP"
+],
+"raw": "```json\n{\n  \"vendor\": \"php\",\n  \"product\": \"php\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-25181",
+"gold": [
+"Advantive",
+"VeraCore"
+],
+"raw": "```json\n{\n  \"vendor\": \"Advantive\",\n  \"product\": \"VeraCore\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2013-2597",
+"gold": [
+"Code Aurora",
+"ACDB Audio Driver"
+],
+"raw": "```json\n{\n  \"vendor\": \"Qualcomm Innovation Center (QuIC)\",\n  \"product\": \"MSM devices and other products\"\n}\n```",
+"tokens": 31,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2022-43769",
+"gold": [
+"Hitachi Vantara",
+"Pentaho Business Analytics (BA) Server"
+],
+"raw": "{\n  \"vendor\": \"Hitachi Vantara\",\n  \"product\": \"Pentaho Business Analytics Server\"\n}",
+"tokens": 25,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-37580",
+"gold": [
+"Synacor",
+"Zimbra Collaboration Suite (ZCS)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Zimbra\",\n  \"product\": \"Zimbra Collaboration (ZCS) 8\"\n}\n```",
+"tokens": 31,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-39964",
+"gold": [
+"Linux",
+"Kernel"
+],
+"raw": "```json\n{\n  \"vendor\": \"Linux\",\n  \"product\": \"kernel\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-133323",
+"gold": [
+"Mitel",
+"MiCollab"
+],
+"raw": "{\n  \"vendor\": \"Mitel\",\n  \"product\": \"MiCollab\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-97229",
+"gold": [
+"GitLab",
+"Community Edition and Enterprise Edition"
+],
+"raw": "{\n  \"vendor\": \"GitLab\",\n  \"product\": \"GitLab CE/EE\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-154269",
+"gold": [
+"Drupal",
+"Core"
+],
+"raw": "{\n  \"vendor\": \"Drupal\",\n  \"product\": \"Drupal core\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-24816",
+"gold": [
+"OSGeo",
+"JAI-EXT"
+],
+"raw": "{\n  \"vendor\": \"ESRI\",\n  \"product\": \"JAI-EXT\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2019-10149",
+"gold": [
+"Exim",
+"Mail Transfer Agent (MTA)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Exim\",\n  \"product\": \"Exim\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-1671",
+"gold": [
+"Sophos",
+"Web Appliance"
+],
+"raw": "```json\n{\n  \"vendor\": \"Sophos\",\n  \"product\": \"Web Appliance\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-19490",
+"gold": [
+"Citrix",
+"NetScaler"
+],
+"raw": "{\n  \"vendor\": \"Citrix\",\n  \"product\": \"NetScaler ADC and NetScaler Gateway\"\n}",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-15069",
+"gold": [
+"Sophos",
+"XG Firewall"
+],
+"raw": "```json\n{\n  \"vendor\": \"Sophos\",\n  \"product\": \"XG Firewall\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-4346",
+"gold": [
+"KNX Association",
+"KNX Protocol Connection Authorization Option 1"
+],
+"raw": "{\n  \"vendor\": \"KNX\",\n  \"product\": \"KNX devices\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-49897",
+"gold": [
+"FXC",
+"AE1021, AE1021PE"
+],
+"raw": "{\n  \"vendor\": \"AE\",\n  \"product\": \"AE1021PE\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-133311",
+"gold": [
+"Mitel",
+"MiCollab"
+],
+"raw": "{\n  \"vendor\": \"Mitel\",\n  \"product\": \"MiCollab\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-8655",
+"gold": [
+"EyesOfNetwork",
+"EyesOfNetwork"
+],
+"raw": "{\n  \"vendor\": \"EyesOfNetwork\",\n  \"product\": \"EyesOfNetwork 5.3\"\n}",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-40407",
+"gold": [
+"Reolink",
+"RLC-410W IP Camera"
+],
+"raw": "{\n  \"vendor\": \"reolink\",\n  \"product\": \"RLC-410W v3.0.0.136_20121102\"\n}",
+"tokens": 43,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-12569",
+"gold": [
+"PTC",
+"Windchill and FlexPLM"
+],
+"raw": "{\n  \"vendor\": \"PTC\",\n  \"product\": \"PTC Windchill PDMlink and PTC FlexPLM\"\n}",
+"tokens": 30,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-26318",
+"gold": [
+"WatchGuard",
+"Firebox and XTM Appliances"
+],
+"raw": "{\n  \"vendor\": \"Fireware\",\n  \"product\": \"WatchGuard Firebox and XTM\"\n}",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2019-11707",
+"gold": [
+"Mozilla",
+"Firefox and Thunderbird"
+],
+"raw": "{\n  \"vendor\": \"Mozilla\",\n  \"product\": \"Firefox\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-26485",
+"gold": [
+"Mozilla",
+"Firefox"
+],
+"raw": "{\n  \"vendor\": \"Mozilla\",\n  \"product\": \"Firefox\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-43093",
+"gold": [
+"Android",
+"Framework"
+],
+"raw": "{\n  \"vendor\": \"Apache\",\n  \"product\": \"ExternalStorageProvider\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-6549",
+"gold": [
+"Citrix",
+"NetScaler ADC and NetScaler Gateway"
+],
+"raw": "```json\n{\n  \"vendor\": \"Citrix\",\n  \"product\": \"NetScaler ADC and NetScaler Gateway\"\n}\n```",
+"tokens": 27,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-45249",
+"gold": [
+"Acronis",
+"Cyber Infrastructure (ACI)"
+],
+"raw": "{\n  \"vendor\": \"Acronis\",\n  \"product\": \"Cyber Infrastructure\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-16928",
+"gold": [
+"Exim",
+"Exim Internet Mailer"
+],
+"raw": "```json\n{\n  \"vendor\": \"Exim\",\n  \"product\": \"Exim\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-42018",
+"gold": [
+"JFrog",
+"Artifactory"
+],
+"raw": "```json\n{\n  \"vendor\": \"JFrog\",\n  \"product\": \"Artifactory\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-0920",
+"gold": [
+"Android",
+"Kernel"
+],
+"raw": "```json\n{\n  \"vendor\": \"Android\",\n  \"product\": \"Android kernel\"\n}\n```",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-7028",
+"gold": [
+"GitLab",
+"GitLab CE/EE"
+],
+"raw": "{\n  \"vendor\": \"GitLab\",\n  \"product\": \"GitLab CE/EE\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-27876",
+"gold": [
+"Veritas",
+"Backup Exec Agent"
+],
+"raw": "{\n  \"vendor\": \"Veritas\",\n  \"product\": \"Backup Exec\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-41450",
+"gold": [
+"Danfoss",
+"AK-SM 800A Series"
+],
+"raw": "```json\n{\n  \"vendor\": \"Danfoss\",\n  \"product\": \"AKSM8xxA Series\"\n}\n```",
+"tokens": 27,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-4428",
+"gold": [
+"IBM",
+"Data Risk Manager"
+],
+"raw": "```json\n{\n  \"vendor\": \"IBM\",\n  \"product\": \"Data Risk Manager\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-52691",
+"gold": [
+"SmarterTools",
+"SmarterMail"
+],
+"raw": "```json\n{\n  \"vendor\": \"The mail server vendor\",\n  \"product\": \"The mail server\"\n}\n```",
+"tokens": 25,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2010-5330",
+"gold": [
+"Ubiquiti",
+"AirOS"
+],
+"raw": "{\n  \"vendor\": \"Ubiquiti\",\n  \"product\": \"Nanostation5\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-8720",
+"gold": [
+"WebKitGTK",
+"WebKitGTK"
+],
+"raw": "```json\n{\n  \"vendor\": \"WebKit\",\n  \"product\": \"WebKit\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-41265",
+"gold": [
+"Qlik",
+"Sense"
+],
+"raw": "{\n  \"vendor\": \"Qlik\",\n  \"product\": \"Qlik Sense Enterprise for Windows\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-3156",
+"gold": [
+"Sudo",
+"Sudo"
+],
+"raw": "```json\n{\n  \"vendor\": \"Sudo\",\n  \"product\": \"Sudo\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-58072",
+"gold": [
+"Veeam",
+"Service Provider Console"
+],
+"raw": "{\n  \"vendor\": \"Veeam\",\n  \"product\": \"Service Provider Console\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-42948",
+"gold": [
+"Fortra",
+"Cobalt Strike"
+],
+"raw": "```json\n{\n  \"vendor\": \"Cobalt Strike\",\n  \"product\": \"4.7.1\"\n}\n```",
+"tokens": 27,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2014-3931",
+"gold": [
+"Looking Glass",
+"Multi-Router Looking Glass (MRLG)"
+],
+"raw": "```json\n{\n  \"vendor\": \"MRLG\",\n  \"product\": \"fastping.c\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2021-26829",
+"gold": [
+"OpenPLC",
+"ScadaBR"
+],
+"raw": "```json\n{\n  \"vendor\": \"OpenPLC\",\n  \"product\": \"ScadaBR\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-4388",
+"gold": [
+"Liferay",
+"Portal and DXP"
+],
+"raw": "{\n  \"vendor\": \"Liferay\",\n  \"product\": \"Liferay Portal\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-35405",
+"gold": [
+"Zoho",
+"ManageEngine"
+],
+"raw": "```json\n{\n  \"vendor\": \"Zoho\",\n  \"product\": \"ManageEngine Password Manager Pro\",\n  \"affected_versions\": [\n    \"before 12101\",\n    \"PAM360 before 5510\"\n  ]\n}\n```",
+"tokens": 57,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-23752",
+"gold": [
+"Joomla!",
+"Joomla!"
+],
+"raw": "```json\n{\n  \"vendor\": \"Joomla!\",\n  \"product\": \"Joomla! 4.0.0 through 4.2.7\"\n}\n```",
+"tokens": 36,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2014-6287",
+"gold": [
+"Rejetto",
+"HTTP File Server (HFS)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Rejetto\",\n  \"product\": \"HTTP File Server\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-35939",
+"gold": [
+"Craft CMS",
+"Craft CMS"
+],
+"raw": "{\n  \"vendor\": \"Craft\",\n  \"product\": \"Craft CMS\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-44487",
+"gold": [
+"IETF",
+"HTTP/2"
+],
+"raw": "```json\n{\n  \"vendor\": \"HTTP/2\",\n  \"product\": \"HTTP/2\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-47246",
+"gold": [
+"SysAid",
+"SysAid Server"
+],
+"raw": "{\n  \"vendor\": \"SysAid\",\n  \"product\": \"SysAid On-Premise\"\n}",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-45321",
+"gold": [
+"TanStack",
+"TanStack"
+],
+"raw": "{\n  \"vendor\": \"TanStack\",\n  \"product\": \"tanstack/router\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-47813",
+"gold": [
+"Wing FTP Server",
+"Wing FTP Server"
+],
+"raw": "```json\n{\n  \"vendor\": \"Wing\",\n  \"product\": \"FTP Server\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2021-42237",
+"gold": [
+"Sitecore",
+"XP"
+],
+"raw": "```json\n{\n  \"vendor\": \"Sitecore\",\n  \"product\": \"XP\"\n}\n```",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2014-0780",
+"gold": [
+"InduSoft",
+"Web Studio"
+],
+"raw": "```json\n{\n  \"vendor\": \"InduSoft\",\n  \"product\": \"NTWebServer\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-27101",
+"gold": [
+"Accellion",
+"FTA"
+],
+"raw": "```json\n{\n  \"vendor\": \"Accellion\",\n  \"product\": \"FTA 9_12_370 and earlier\"\n}\n```",
+"tokens": 33,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-9276",
+"gold": [
+"Paessler",
+"PRTG Network Monitor"
+],
+"raw": "{\n  \"vendor\": \"PRTG\",\n  \"product\": \"PRTG Network Monitor\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-103406",
+"gold": [
+"Hewlett Packard Enterprise (HPE)",
+"Juniper Session Smart Conductor and Session Smart Router"
+],
+"raw": "{\n  \"vendor\": \"Juniper Networks\",\n  \"product\": \"Session Smart Conductor\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2021-22506",
+"gold": [
+"Micro Focus",
+"Micro Focus Access Manager"
+],
+"raw": "```json\n{\n  \"vendor\": \"Micro Focus\",\n  \"product\": \"Access Manager\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-29256",
+"gold": [
+"Arm",
+"Mali Graphics Processing Unit (GPU)"
+],
+"raw": "{\n  \"vendor\": \"Arm\",\n  \"product\": \"Mali GPU\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2015-3246",
+"gold": [
+"Red Hat",
+"Libuser"
+],
+"raw": "{\n  \"vendor\": \"SUSE\",\n  \"product\": \"usermode\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2019-9875",
+"gold": [
+"Sitecore",
+"CMS and Experience Platform (XP)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Sitecore\",\n  \"product\": \"Sitecore\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-4123",
+"gold": [
+"Grafana",
+"Grafana"
+],
+"raw": "{\n  \"vendor\": \"Grafana\",\n  \"product\": \"Grafana\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-20124",
+"gold": [
+"DrayTek",
+"VigorConnect"
+],
+"raw": "{\n  \"vendor\": \"Draytek\",\n  \"product\": \"VigorConnect\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-19006",
+"gold": [
+"Sangoma",
+"FreePBX"
+],
+"raw": "```json\n{\n  \"vendor\": \"Sangoma\",\n  \"product\": \"FreePBX\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-57727",
+"gold": [
+"SimpleHelp",
+"SimpleHelp"
+],
+"raw": "```json\n{\n  \"vendor\": \"SimpleHelp\",\n  \"product\": \"remote support software v5.5.7 and before\"\n}\n```",
+"tokens": 31,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-90817",
+"gold": [
+"Vanderbilt University",
+"Research Electronic Data Capture (REDCap)"
+],
+"raw": "{\n  \"vendor\": \"REDCap\",\n  \"product\": \"REDCap\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2020-5741",
+"gold": [
+"Plex",
+"Media Server"
+],
+"raw": "```json\n{\n  \"vendor\": \"Plex\",\n  \"product\": \"Media Server\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-7473",
+"gold": [
+"Arista",
+"Extensible Operating System"
+],
+"raw": "{\n  \"vendor\": \"Arista\",\n  \"product\": \"EOS\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-7961",
+"gold": [
+"Liferay",
+"Liferay Portal"
+],
+"raw": "```json\n{\n  \"vendor\": \"Liferay\",\n  \"product\": \"Liferay Portal\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-67277",
+"gold": [
+"MikroTik",
+"RouterOS"
+],
+"raw": "{\n  \"vendor\": \"RouterOS\",\n  \"product\": \"RouterOS\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2020-10181",
+"gold": [
+"Sumavision",
+"Enhanced Multimedia Router (EMR)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Sumavision\",\n  \"product\": \"EMR30\"\n}\n```",
+"tokens": 25,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-1709",
+"gold": [
+"ConnectWise",
+"ScreenConnect"
+],
+"raw": "```json\n{\n  \"vendor\": \"ConnectWise\",\n  \"product\": \"ScreenConnect\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-6334",
+"gold": [
+"NETGEAR",
+"DGN2200 Devices"
+],
+"raw": "{\n  \"vendor\": \"NETGEAR\",\n  \"product\": \"DGN2200\"\n}",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-10758",
+"gold": [
+"MongoDB",
+"mongo-express"
+],
+"raw": "```json\n{\n  \"vendor\": \"MongoDB\",\n  \"product\": \"Mongo-express\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-4716",
+"gold": [
+"IBM",
+"Planning Analytics"
+],
+"raw": "```json\n{\n  \"vendor\": \"IBM\",\n  \"product\": \"Planning Analytics\"\n}\n```",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-27877",
+"gold": [
+"Veritas",
+"Backup Exec Agent"
+],
+"raw": "```json\n{\n  \"vendor\": \"Veritas\",\n  \"product\": \"Backup Exec\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-29927",
+"gold": [
+"Vercel",
+"Next.js"
+],
+"raw": "```json\n{\n  \"vendor\": \"next\",\n  \"product\": \"next.js\"\n}\n```",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-47565",
+"gold": [
+"QNAP",
+"VioStor NVR"
+],
+"raw": "{\n  \"vendor\": \"QNAP\",\n  \"product\": \"QVRS NVR\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-24061",
+"gold": [
+"GNU",
+"InetUtils"
+],
+"raw": "```json\n{\n  \"vendor\": \"GNU Inetutils\",\n  \"product\": \"telnetd\"\n}\n```",
+"tokens": 25,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-61500",
+"gold": [
+"Rejetto",
+"HTTP File Server (HFS)"
+],
+"raw": "{\n  \"vendor\": \"Rejetto\",\n  \"product\": \"HFS\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-48365",
+"gold": [
+"Qlik",
+"Sense"
+],
+"raw": "{\n  \"vendor\": \"Qlik\",\n  \"product\": \"Qlik Sense Enterprise for Windows\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-46747",
+"gold": [
+"F5",
+"BIG-IP Configuration Utility"
+],
+"raw": "{\n  \"vendor\": \"F5 Networks\",\n  \"product\": \"BIG-IP\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-123158",
+"gold": [
+"OpenBSD",
+"OpenSSH"
+],
+"raw": "{\n  \"vendor\": \"The Linux Project\",\n  \"product\": \"OpenSSH\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-5086",
+"gold": [
+"Dassault Systèmes",
+"DELMIA Apriso"
+],
+"raw": "{\n  \"vendor\": \"Delsys\",\n  \"product\": \"DELMIA Apriso\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-34291",
+"gold": [
+"Langflow",
+"Langflow"
+],
+"raw": "{\n  \"vendor\": \"Langflow\",\n  \"product\": \"Langflow\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-36193",
+"gold": [
+"PEAR",
+"Archive_Tar"
+],
+"raw": "```json\n{\n  \"vendor\": \"Archive_Tar\",\n  \"product\": \"Tar.php\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-45727",
+"gold": [
+"North Grid",
+"Proself"
+],
+"raw": "{\n  \"vendor\": \"Proself\",\n  \"product\": \"Enterprise/Standard Edition Ver5.62 and earlier, Gateway Edition Ver1.65 and earlier, Mail Sanitize Edition Ver1.08 and earlier\"\n}",
+"tokens": 49,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2024-51378",
+"gold": [
+"CyberPersons",
+"CyberPanel"
+],
+"raw": "{\n  \"vendor\": \"CyberPanel\",\n  \"product\": \"CyberPanel\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2020-16846",
+"gold": [
+"SaltStack",
+"Salt"
+],
+"raw": "```json\n{\n  \"vendor\": \"SaltStack\",\n  \"product\": \"Salt\"\n}\n```",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-72530",
+"gold": [
+"TrueConf",
+"Server"
+],
+"raw": "{\n  \"vendor\": \"TrueConf\",\n  \"product\": \"TrueConf Server\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-18362",
+"gold": [
+"Kaseya",
+"Virtual System/Server Administrator (VSA)"
+],
+"raw": "{\n  \"vendor\": \"Kaseya\",\n  \"product\": \"VSA\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-6077",
+"gold": [
+"NETGEAR",
+"Wireless Router DGN2200"
+],
+"raw": "```json\n{\n  \"vendor\": \"NETGEAR\",\n  \"product\": \"DGN2200\"\n}\n```",
+"tokens": 27,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-10221",
+"gold": [
+"rConfig",
+"rConfig"
+],
+"raw": "```json\n{\n  \"vendor\": \"rConfig\",\n  \"product\": \"lib/ajaxHandlers/ajaxAddTemplate.php\"\n}\n```",
+"tokens": 27,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-28987",
+"gold": [
+"SolarWinds",
+"Web Help Desk"
+],
+"raw": "```json\n{\n  \"vendor\": \"SolarWinds\",\n  \"product\": \"Web Help Desk (WHD)\"\n}\n```",
+"tokens": 27,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-7841",
+"gold": [
+"Schneider Electric",
+"U.motion Builder"
+],
+"raw": "```json\n{\n  \"vendor\": \"U.motion\",\n  \"product\": \"U.motion Builder\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-1316",
+"gold": [
+"Edimax",
+"IC-7100 IP Camera"
+],
+"raw": "```json\n{\n  \"vendor\": \"Edimax\",\n  \"product\": \"IC-7100\"\n}\n```",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-39144",
+"gold": [
+"XStream",
+"XStream"
+],
+"raw": "{\n  \"vendor\": \"Apache\",\n  \"product\": \"XStream\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2022-26352",
+"gold": [
+"dotCMS",
+"dotCMS"
+],
+"raw": "{\n  \"vendor\": \"dotCMS\",\n  \"product\": \"ContentResource\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-1000353",
+"gold": [
+"Jenkins",
+"Jenkins"
+],
+"raw": "{\n  \"vendor\": \"Atlassian\",\n  \"product\": \"Jenkins\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2021-27561",
+"gold": [
+"Yealink",
+"Device Management"
+],
+"raw": "```json\n{\n  \"vendor\": \"Yealink\",\n  \"product\": \"Device Management (DM)\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-63030",
+"gold": [
+"WordPress",
+"Core"
+],
+"raw": "```json\n{\n  \"vendor\": \"WordPress\",\n  \"product\": \"WordPress\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-59689",
+"gold": [
+"Libraesva",
+"Email Security Gateway"
+],
+"raw": "{\n  \"vendor\": \"Libraesva\",\n  \"product\": \"ESG\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-57968",
+"gold": [
+"Advantive",
+"VeraCore"
+],
+"raw": "```json\n{\n  \"vendor\": \"Advantive\",\n  \"product\": \"VeraCore\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2013-4810",
+"gold": [
+"Hewlett Packard (HP)",
+"ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management"
+],
+"raw": "{\n  \"vendor\": \"HP\",\n  \"product\": \"ProCurve Manager (PCM), PCM+ , Identity Driven Manager (IDM), Application Lifecycle Management\"\n}",
+"tokens": 35,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2025-9242",
+"gold": [
+"WatchGuard",
+"Firebox"
+],
+"raw": "{\n  \"vendor\": \"WatchGuard\",\n  \"product\": \"Fireware OS\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-4610",
+"gold": [
+"Arm",
+"Mali GPU Kernel Driver"
+],
+"raw": "```json\n{\n  \"vendor\": \"Arm Ltd\",\n  \"product\": \"Bifrost GPU Kernel Driver\"\n}\n```",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-3248",
+"gold": [
+"Langflow",
+"Langflow"
+],
+"raw": "```json\n{\n  \"vendor\": \"Langflow\",\n  \"product\": \"Langflow\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-84869",
+"gold": [
+"ConnectWise",
+"ScreenConnect"
+],
+"raw": "```json\n{\n  \"vendor\": \"ScreenConnect\",\n  \"product\": \"ScreenConnect client\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2016-8562",
+"gold": [
+"Siemens",
+"SIMATIC CP"
+],
+"raw": "{\n  \"vendor\": \"Siemens\",\n  \"product\": \"SIMATIC CP 1543-1, SIPLUS NET CP 1543-1\"\n}",
+"tokens": 38,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-60004",
+"gold": [
+"Gitea",
+"Gitea"
+],
+"raw": "```json\n{\n  \"vendor\": \"Gitea\",\n  \"product\": \"Gitea\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-1000486",
+"gold": [
+"Primetek",
+"Primefaces Application"
+],
+"raw": "```json\n{\n  \"vendor\": \"Primetek\",\n  \"product\": \"Primefaces 5.x\"\n}\n```",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-15752",
+"gold": [
+"Docker",
+"Desktop Community Edition"
+],
+"raw": "{\n  \"vendor\": \"Docker\",\n  \"product\": \"Docker Desktop Community Edition\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-28799",
+"gold": [
+"QNAP",
+"Network Attached Storage (NAS)"
+],
+"raw": "{\n  \"vendor\": \"QNAP Systems Inc.\",\n  \"product\": \"HBS 3\"\n}",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-106931",
+"gold": [
+"EG Secure Solutions",
+"SiteGuard Server Edition"
+],
+"raw": "```json\n{\n  \"vendor\": \"SiteGuard\",\n  \"product\": \"Server Edition\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2020-4430",
+"gold": [
+"IBM",
+"Data Risk Manager"
+],
+"raw": "{\n  \"vendor\": \"IBM\",\n  \"product\": \"Data Risk Manager\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-27852",
+"gold": [
+"Checkbox",
+"Checkbox Survey"
+],
+"raw": "```json\n{\n  \"vendor\": \"Checkbox\",\n  \"product\": \"Checkbox Survey\"\n}\n```",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-57728",
+"gold": [
+"SimpleHelp",
+"SimpleHelp"
+],
+"raw": "```json\n{\n  \"vendor\": \"SimpleHelp\",\n  \"product\": \"remote support software v5.5.7 and before\"\n}\n```",
+"tokens": 31,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-23871",
+"gold": [
+"Meta Platforms",
+"WhatsApp"
+],
+"raw": "{\n  \"vendor\": \"Facebook\",\n  \"product\": \"WhatsApp\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2024-1708",
+"gold": [
+"ConnectWise",
+"ScreenConnect"
+],
+"raw": "```json\n{\n  \"vendor\": \"ConnectWise\",\n  \"product\": \"ScreenConnect\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-24919",
+"gold": [
+"Check Point",
+"Quantum Security Gateways"
+],
+"raw": "{\n  \"vendor\": \"Check Point\",\n  \"product\": \"Security Gateways\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-35395",
+"gold": [
+"Realtek",
+"AP-Router SDK"
+],
+"raw": "{\n  \"vendor\": \"Realtek\",\n  \"product\": \"Jungle SDK\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-6789",
+"gold": [
+"Exim",
+"Exim"
+],
+"raw": "```json\n{\n  \"vendor\": \"Exim\",\n  \"product\": \"SMTP listener\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-11652",
+"gold": [
+"SaltStack",
+"Salt"
+],
+"raw": "{\n  \"vendor\": \"SaltStack\",\n  \"product\": \"Salt\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2019-9082",
+"gold": [
+"ThinkPHP",
+"ThinkPHP"
+],
+"raw": "```json\n{\n  \"vendor\": \"ThinkPHP\",\n  \"product\": \"Open Source BMS\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-48927",
+"gold": [
+"TeleMessage",
+"TM SGNL"
+],
+"raw": "{\n  \"vendor\": \"TeleMessage\",\n  \"product\": \"TeleMessage Service\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-8110",
+"gold": [
+"Gogs",
+"Gogs"
+],
+"raw": "```json\n{\n  \"vendor\": \"Gogs\",\n  \"product\": \"Gogs\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-20062",
+"gold": [
+"ThinkPHP",
+"noneCms"
+],
+"raw": "```json\n{\n  \"vendor\": \"NoneCms\",\n  \"product\": \"NoneCms V1.3\"\n}\n```",
+"tokens": 28,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2017-7494",
+"gold": [
+"Samba",
+"Samba"
+],
+"raw": "```json\n{\n  \"vendor\": \"Samba\",\n  \"product\": \"Samba\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-42258",
+"gold": [
+"BQE",
+"BillQuick Web Suite"
+],
+"raw": "{\n  \"vendor\": \"BQE\",\n  \"product\": \"BillQuick Web Suite\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-66644",
+"gold": [
+"Array Networks",
+"ArrayOS AG"
+],
+"raw": "```json\n{\n  \"vendor\": \"Array Networks\",\n  \"product\": \"ArrayOS\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-43939",
+"gold": [
+"Hitachi Vantara",
+"Pentaho Business Analytics (BA) Server"
+],
+"raw": "```json\n{\n  \"vendor\": \"Hitachi Vantara\",\n  \"product\": \"Pentaho Business Analytics Server\"\n}\n```",
+"tokens": 29,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-17562",
+"gold": [
+"Embedthis",
+"GoAhead"
+],
+"raw": "{\n  \"vendor\": \"Embedthis\",\n  \"product\": \"GoAhead\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2014-0160",
+"gold": [
+"OpenSSL",
+"OpenSSL"
+],
+"raw": "```json\n{\n  \"vendor\": \"OpenSSL\",\n  \"product\": \"OpenSSL\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-5689",
+"gold": [
+"Intel",
+"Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability"
+],
+"raw": "{\n  \"vendor\": \"Intel\",\n  \"product\": \"Intel Active Management Technology (AMT), Intel Standard Manageability (ISM), and Intel Small Business Technology (SBT)\"\n}",
+"tokens": 38,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-48384",
+"gold": [
+"Git",
+"Git"
+],
+"raw": "```json\n{\n  \"vendor\": \"Git\",\n  \"product\": \"Git\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-10987",
+"gold": [
+"Tenda",
+"AC1900 Router AC15 Model"
+],
+"raw": "```json\n{\n  \"vendor\": \"Tenda\",\n  \"product\": \"AC15 AC1900\"\n}\n```",
+"tokens": 28,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-31755",
+"gold": [
+"Tenda",
+"AC11 Router"
+],
+"raw": "```json\n{\n  \"vendor\": \"Tenda\",\n  \"product\": \"AC11\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2016-1555",
+"gold": [
+"NETGEAR",
+"Wireless Access Point (WAP) Devices"
+],
+"raw": "{\n  \"vendor\": \"Netgear\",\n  \"product\": \"WN604, WN802Tv2, WNAP210v2, WNAP320, WNDAP350, WNDAP360, WNDAP660\"\n}",
+"tokens": 62,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-27562",
+"gold": [
+"Arm",
+"Trusted Firmware"
+],
+"raw": "{\n  \"vendor\": \"Arm\",\n  \"product\": \"Arm Trusted Firmware\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-68613",
+"gold": [
+"n8n",
+"n8n"
+],
+"raw": "{\n  \"vendor\": \"n8n\",\n  \"product\": \"n8n\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-36260",
+"gold": [
+"Hikvision",
+"Security cameras web server"
+],
+"raw": "{\n  \"vendor\": \"Hikvision\",\n  \"product\": \"Web server of some Hikvision product\"\n}",
+"tokens": 25,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-25914",
+"gold": [
+"Danfoss",
+"AK-SM 800A Series"
+],
+"raw": "```json\n{\n  \"vendor\": \"Unknown\",\n  \"product\": \"Unknown\"\n}\n```",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": true
+},
+{
+"id": "CVE-2026-125160",
+"gold": [
+"TYPO3",
+"TYPO3 CMS"
+],
+"raw": "{\n  \"vendor\": \"TYPO3\",\n  \"product\": \"TYPO3\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-12149",
+"gold": [
+"Red Hat",
+"JBoss Application Server"
+],
+"raw": "```json\n{\n  \"vendor\": \"Red Hat\",\n  \"product\": \"JBoss Application Server\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2020-17463",
+"gold": [
+"Fuel CMS",
+"Fuel CMS"
+],
+"raw": "```json\n{\n  \"vendor\": \"FUEL CMS\",\n  \"product\": \"FUEL CMS 1.4.7\"\n}\n```",
+"tokens": 30,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2022-22706",
+"gold": [
+"Arm",
+"Mali Graphics Processing Unit (GPU)"
+],
+"raw": "{\n  \"vendor\": \"Arm\",\n  \"product\": \"Mali GPU Kernel Driver\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-56291",
+"gold": [
+"Balbooa",
+"Forms"
+],
+"raw": "```json\n{\n  \"vendor\": \"balbooa.com\",\n  \"product\": \"Balbooa Forms\"\n}\n```",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2020-5735",
+"gold": [
+"Amcrest",
+"Cameras and Network Video Recorder (NVR)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Amcrest\",\n  \"product\": \"Cameras and NVR\"\n}\n```",
+"tokens": 25,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-131914",
+"gold": [
+"Idunno",
+"AntiCsrf"
+],
+"raw": "{\n  \"vendor\": \"Idunno\",\n  \"product\": \"AntiCsrf\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-44077",
+"gold": [
+"Zoho",
+"ManageEngine ServiceDesk Plus (SDP) / SupportCenter Plus"
+],
+"raw": "```json\n{\n  \"vendor\": \"Zoho\",\n  \"product\": \"ServiceDesk Plus\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-63077",
+"gold": [
+"JetBrains",
+"TeamCity"
+],
+"raw": "```json\n{\n  \"vendor\": \"JetBrains\",\n  \"product\": \"TeamCity\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-41244",
+"gold": [
+"Broadcom",
+"VMware Aria Operations and VMware Tools"
+],
+"raw": "```json\n{\n  \"vendor\": \"VMware\",\n  \"product\": \"Aria Operations and VMware Tools\"\n}\n```",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2022-23134",
+"gold": [
+"Zabbix",
+"Frontend"
+],
+"raw": "```json\n{\n  \"vendor\": \"Zabbix\",\n  \"product\": \"Zabbix Frontend\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-39780",
+"gold": [
+"ASUS",
+"RT-AX55 Routers"
+],
+"raw": "{\n  \"vendor\": \"ASUS\",\n  \"product\": \"RT-AX55\"\n}",
+"tokens": 21,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-7602",
+"gold": [
+"Drupal",
+"Core"
+],
+"raw": "{\n  \"vendor\": \"Drupal\",\n  \"product\": \"Drupal\"\n}",
+"tokens": 16,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2025-4008",
+"gold": [
+"Smartbedded",
+"Meteobridge"
+],
+"raw": "{\n  \"vendor\": \"Meteobridge\",\n  \"product\": \"Meteobridge web interface\"\n}",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2024-23897",
+"gold": [
+"Jenkins",
+"Jenkins Command Line Interface (CLI)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Jenkins\",\n  \"product\": \"Jenkins\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-48558",
+"gold": [
+"SimpleHelp",
+"SimpleHelp"
+],
+"raw": "{\n  \"vendor\": \"SimpleHelp\",\n  \"product\": \"SimpleHelp\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2014-6278",
+"gold": [
+"GNU",
+"GNU Bash"
+],
+"raw": "{\n  \"vendor\": \"GNU\",\n  \"product\": \"Bash\"\n}",
+"tokens": 17,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-36845",
+"gold": [
+"Juniper",
+"Junos OS"
+],
+"raw": "{\n  \"vendor\": \"Juniper Networks\",\n  \"product\": \"Junos OS\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2024-5217",
+"gold": [
+"ServiceNow",
+"Utah, Vancouver, and Washington DC Now Platform"
+],
+"raw": "{\n  \"vendor\": \"ServiceNow\",\n  \"product\": \"Now Platform\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2017-18368",
+"gold": [
+"Zyxel",
+"P660HN-T1A Routers"
+],
+"raw": "{\n  \"vendor\": \"ZyXEL\",\n  \"product\": \"P660HN-T1A\"\n}",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-45247",
+"gold": [
+"Mirasvit",
+"Mirasvit Full Page Cache Warmer"
+],
+"raw": "{\n  \"vendor\": \"Mirasvit\",\n  \"product\": \"Full Page Cache Warmer for Magento 2\"\n}",
+"tokens": 26,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-20253",
+"gold": [
+"Splunk",
+"Enterprise"
+],
+"raw": "{\n  \"vendor\": \"Splunk\",\n  \"product\": \"Splunk Enterprise\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-15811",
+"gold": [
+"DotNetNuke (DNN)",
+"DotNetNuke (DNN)"
+],
+"raw": "```json\n{\n  \"vendor\": \"DotNetNuke\",\n  \"product\": \"DNN (aka DotNetNuke)\"\n}\n```",
+"tokens": 30,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2023-1389",
+"gold": [
+"TP-Link",
+"Archer AX21"
+],
+"raw": "{\n  \"vendor\": \"TP-Link\",\n  \"product\": \"Archer AX21 (AX1800)\"\n}",
+"tokens": 28,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2018-14933",
+"gold": [
+"NUUO",
+"NVRmini Devices"
+],
+"raw": "```json\n{\n  \"vendor\": \"nuuon\",\n  \"product\": \"NVRmini\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-48908",
+"gold": [
+"JoomShaper",
+"SP Page Builder"
+],
+"raw": "```json\n{\n  \"vendor\": \"SP Page Builder\",\n  \"product\": \"Joomla\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": false,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2018-19410",
+"gold": [
+"Paessler",
+"PRTG Network Monitor"
+],
+"raw": "{\n  \"vendor\": \"PRTG\",\n  \"product\": \"Network Monitor\"\n}",
+"tokens": 19,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2026-134624",
+"gold": [
+"N-able",
+"MailAssure"
+],
+"raw": "{\n  \"vendor\": \"N-able\",\n  \"product\": \"MailAssure (SpamExperts)\"\n}",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-110936",
+"gold": [
+"Siemens",
+"Software Center"
+],
+"raw": "{\n  \"vendor\": \"Siemens\",\n  \"product\": \"Software Center\"\n}",
+"tokens": 18,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-27104",
+"gold": [
+"Accellion",
+"FTA"
+],
+"raw": "```json\n{\n  \"vendor\": \"Accellion\",\n  \"product\": \"FTA 9_12_370 and earlier\"\n}\n```",
+"tokens": 33,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2023-50224",
+"gold": [
+"TP-Link",
+"TL-WR841N"
+],
+"raw": "{\n  \"vendor\": \"TP-Link\",\n  \"product\": \"TL-WR841N\"\n}",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-8956",
+"gold": [
+"PTZOptics",
+"PT30X-SDI/NDI Cameras"
+],
+"raw": "{\n  \"vendor\": \"PTZOptics\",\n  \"product\": \"PT30X-SDI/NDI-xx\"\n}",
+"tokens": 30,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-34909",
+"gold": [
+"Ubiquiti",
+"UniFi OS"
+],
+"raw": "{\n  \"vendor\": \"D-Link\",\n  \"product\": \"UniFi OS\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": false,
+"p": true,
+"v_usable": false,
+"gave_up": false
+},
+{
+"id": "CVE-2018-7445",
+"gold": [
+"MikroTik",
+"RouterOS"
+],
+"raw": "{\n  \"vendor\": \"mikrotik\",\n  \"product\": \"routeros\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-136858",
+"gold": [
+"JetBrains",
+"TeamCity"
+],
+"raw": "```json\n{\n  \"vendor\": \"JetBrains\",\n  \"product\": \"TeamCity\"\n}\n```",
+"tokens": 22,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2024-23692",
+"gold": [
+"Rejetto",
+"HTTP File Server"
+],
+"raw": "```json\n{\n  \"vendor\": \"Rejetto\",\n  \"product\": \"HTTP File Server\"\n}\n```",
+"tokens": 24,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2021-35394",
+"gold": [
+"Realtek",
+"Jungle Software Development Kit (SDK)"
+],
+"raw": "```json\n{\n  \"vendor\": \"Realtek\",\n  \"product\": \"Jungle SDK\"\n}\n```",
+"tokens": 23,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": false,
+"v_usable": true,
+"gave_up": false
+},
+{
+"id": "CVE-2026-42016",
+"gold": [
+"JFrog",
+"Artifactory"
+],
+"raw": "{\n  \"vendor\": \"JFrog\",\n  \"product\": \"Artifactory\"\n}",
+"tokens": 20,
+"stopped": true,
+"usable": true,
+"v": true,
+"p": true,
+"v_usable": true,
+"gave_up": false
+}
+]
